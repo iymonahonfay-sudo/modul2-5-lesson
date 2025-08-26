@@ -1,0 +1,55 @@
+.container{
+    width: full;
+    max-width: 1200px;
+    margin: auto;
+}
+
+
+.ul{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    list-style: none;
+    margin-bottom: 68px;
+}
+ul li{
+color: white;
+    background-color: red;
+    padding: 10px 30px;
+    border-radius: 20px;
+}
+.imgbox{
+   
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 41px;
+}
+.btn{
+    text-align: center;
+    background-color: black;
+    color: white;
+    width: 264px;
+    margin: 0 auto;
+    padding: 30px 0 ;
+    border-radius: 20px;
+    margin-bottom: 41px;
+ 
+
+}
+.content{
+    display: flex;
+    justify-content: space-between;
+}
+.card{
+    background-color: red;
+    padding: 70px;
+    width: 400px;
+    border-radius: 50px;
+}
+.card p{
+    background-color: #61FF00;
+    padding: 20px 10px;
+
+}
+
+    
